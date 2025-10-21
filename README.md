@@ -1,11 +1,13 @@
-🧭 Plan de montaje de discos para Debian + Windows
-Disco	Dispositivo	Punto de montaje	Sistema de archivos	Tamaño aprox	Propósito / Notas
-Disk 0	/dev/sda1	/mnt/storage	ext4	465 GB	HDD viejo → datos no críticos (proyectos, backups, descargas, etc.)
-Disk 1	/dev/sdb1	/home	ext4	1 TB	Carpeta personal de usuario (/home)
-	/dev/sdb2	swap	swap	16 GB	Memoria virtual (opcional)
-Disk 2	/dev/sdc1	/	ext4	111 GB	Sistema Debian (root, SO principal)
-Disk 3	/dev/sdd1	/boot/efi	vfat	100 MB	Partición EFI compartida con Windows (no formatear)
-	/dev/sdd2	(sin montar)	ntfs	953 GB	Windows 11 (no modificar)
+# 🧭 Plan de montaje de discos para Debian + Windows
+
+| Disco      | Dispositivo | Punto de montaje | Sistema de archivos | Tamaño aprox | Propósito / Notas                                                   |
+| :--------- | :---------- | :--------------- | :------------------ | :----------- | :------------------------------------------------------------------ |
+| **Disk 0** | `/dev/sda1` | `/mnt/storage`   | `ext4`              | 465 GB       | HDD viejo → datos no críticos (proyectos, backups, descargas, etc.) |
+| **Disk 1** | `/dev/sdb1` | `/home`          | `ext4`              | 1 TB         | Carpeta personal de usuario (`/home`)                               |
+|            | `/dev/sdb2` | `swap`           | `swap`              | 16 GB        | Memoria virtual (opcional)                                          |
+| **Disk 2** | `/dev/sdc1` | `/`              | `ext4`              | 111 GB       | Sistema Debian (root, SO principal)                                 |
+| **Disk 3** | `/dev/sdd1` | `/boot/efi`      | `vfat`              | 100 MB       | Partición EFI compartida con Windows (**no formatear**)             |
+|            | `/dev/sdd2` | *(sin montar)*   | `ntfs`              | 953 GB       | Windows 11 (no modificar)                                           |
 
 >[!IMPORTANT]
 >Durante la instalación, elige el modo “Manual Partitioning” y verifica los tamaños para no confundir discos.
